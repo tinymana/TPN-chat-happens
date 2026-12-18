@@ -1,0 +1,9 @@
+kind: meet
+title: Meet the house: Lady Desire
+
+VALENTINA (warm): Lady Desire does breakfast at six in the morning, and then she comes over here and plays at night.
+VALENTINA (dry): She brings food. That's against the rules. Nobody's ever said a word, because have you tasted it?
+* beat .8
+VALENTINA (plain): She doesn't always know the answer. But she's been married four times, so she knows a bad one when she sees it.
+VALENTINA (laugh; act=gesture): She crosses them out! She goes, no. No. I dated that one. And whatever's left, she types it in!
+VALENTINA (warm): Honestly, it works more than it should.

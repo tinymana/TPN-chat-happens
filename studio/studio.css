@@ -1,0 +1,21 @@
+@font-face { font-family: "Lilita One"; font-weight: 400; src: url(fonts/lilita-one-latin-400-normal.woff2) format("woff2") }
+@font-face { font-family: "Open Sans"; font-weight: 700; src: url(fonts/open-sans-latin-700-normal.woff2) format("woff2") }
+@font-face { font-family: "Open Sans"; font-weight: 800; src: url(fonts/open-sans-latin-800-normal.woff2) format("woff2") }
+* { box-sizing: border-box; margin: 0 }
+html, body { height: 100%; background: #020518; overflow: hidden; color: #fff8ea; font-family: "Open Sans", sans-serif; font-weight: 700 }
+body { display: grid; place-items: center }
+#tv { position: relative; width: min(100vw, 177.78vh); aspect-ratio: 16/9; overflow: hidden; container-type: size; background: #040a2b }
+#c, #fx { position: absolute; inset: 0; width: 100%; height: 100% }
+.plate { position: absolute; left: 4.2%; bottom: 7%; opacity: 0 }
+.caps #l3 { bottom: 21% }
+#l3 b { display: block; width: max-content; background: #e01e37; color: #fff8ea; padding: .06em .55em .10em; font: 400 4.2cqw/1.15 "Lilita One", sans-serif; border: .3cqw solid #ffc629; border-radius: 1cqw }
+#l3 span { display: block; width: max-content; background: #040a2b; padding: .35em 1em .4em; font-size: 1.9cqw; margin: -.3cqw 0 0 1.4cqw; border-radius: 0 0 .8cqw .8cqw; position: relative; z-index: -1 }
+#bug { position: absolute; right: 2.2%; bottom: 3.6%; width: 9.5%; filter: drop-shadow(0 .2cqw .5cqw #000a); transition: opacity .3s }
+#sample { position: absolute; left: 2.4%; top: 3.4%; font-size: 1.5cqw; background: #040a2bcc; padding: .25em .7em; border-radius: .4cqw } [hidden] { display: none !important }
+#cap { position: absolute; left: 13%; right: 14%; bottom: 4.6%; text-align: center; font-size: 2.4cqw; line-height: 1.35; text-wrap: balance }
+#cap span { background: #020518e0; padding: .08em .5em .14em; box-decoration-break: clone; -webkit-box-decoration-break: clone }
+#load { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 2.4cqw; background: radial-gradient(circle at 50% 40%, #1746d0, #040a2b 72%); transition: opacity .6s; z-index: 5; text-align: center; padding: 4% }
+#load img { width: 44cqw } #load p { font: 400 2.8cqw "Lilita One", sans-serif }
+#ui { position: absolute; left: 50%; bottom: 3%; transform: translateX(-50%); display: flex; gap: .7rem; z-index: 6; transition: opacity .4s } #ui.idle { opacity: 0 } #ui:focus-within { opacity: 1 } .obs #ui { display: none }
+#ui button { font: 700 1rem "Open Sans", sans-serif; color: #040a2b; background: #ffc629; border: 0; border-radius: 8px; padding: .55rem 1rem; min-height: 44px; cursor: pointer } #ui button:hover { background: #ffd968 } #ui button:focus-visible { outline: 3px solid #19d3ff; outline-offset: 2px } #ui button[aria-pressed=false] { opacity: .75 }
+@media (max-width: 640px) { #ui button { padding: .5rem .6rem; font-size: .85rem } }

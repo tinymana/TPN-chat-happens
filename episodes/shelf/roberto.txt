@@ -1,0 +1,12 @@
+kind: story
+title: The button
+
+VALENTINA (warm; act=buzz): People ask me about the button.
+* sfx buzzer
+VALENTINA (plain): This is Roberto. We've been together eleven years. Longest relationship of my life.
+VALENTINA (dry): He's got one job, he's always on time, and he lights up when I touch him. Show me a man who does that.
+* beat 1
+VALENTINA (plain): I did have another button before Roberto. He stuck.
+VALENTINA (tender; look=down): You don't always know why. You press, and you press, and one day there's just nothing there.
+* beat .9
+VALENTINA (laugh): And then you go to the hardware store!

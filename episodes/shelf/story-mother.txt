@@ -1,0 +1,10 @@
+kind: story
+title: My mother watches
+
+VALENTINA (warm): My mother watches this show. Hi, Mama.
+VALENTINA (plain): She plays from the kitchen. She won't type it. She calls me. During the show. I've got my phone off, so she leaves it on the machine.
+VALENTINA (dry; act=count): Valentina, it's B. Valentina, I think it's B. Valentina, why didn't you say it was B?
+* beat .9
+VALENTINA (laugh): It was C, Mama!
+VALENTINA (tender): She's got all of them written down in a little book. Every question, every night. And next to the ones she got right, she draws a star.
+VALENTINA (warm; act=kiss): So if you ever wonder who I'm doing this for. There's a lady in a kitchen with a pencil.

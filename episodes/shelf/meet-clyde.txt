@@ -1,0 +1,9 @@
+kind: meet
+title: Meet the house: The Reverend
+
+VALENTINA (grand): And then there's the Reverend Clyde Clawford.
+VALENTINA (dry): He's a crab. Please, everybody, he's a crab. We went through this.
+VALENTINA (plain): He's got two very large claws and one very small keyboard, and I don't know who thought that was a good idea.
+* beat .8
+VALENTINA (laugh): He tried to type B last night, and he ordered a kayak!
+VALENTINA (warm; act=lean): But when he gets one right, oh, honey. There's an organ. I don't know where the organ comes from. We don't have an organ.

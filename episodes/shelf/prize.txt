@@ -1,0 +1,13 @@
+kind: prize
+title: What you win
+panel p = card | Win the month | You design it: Hair, nose, clothes, name | We build it: A real puppet, made by TPN | It stays: On the network, for good
+
+VALENTINA (warm; act=lean): Let me tell you what you're playing for, because it's ridiculous, and I love it.
+* show p
+VALENTINA (plain; look=screen): You finish the month on top, and we make you a puppet. You pick the hair. You pick the nose. You pick what it wears and what it's called.
+VALENTINA (grand; look=cam): And then it's on the network. For good! It isn't a photo on a wall. It comes out here and plays with us, right next to Omar, and it stays.
+* hide
+* beat .7
+VALENTINA (dry): Nobody's ever offered me that. I'm already a puppet, and nobody's ever offered me that.
+VALENTINA (warm): You don't need to be here every night. You don't need to be a genius. You just need to keep coming back and typing one little letter.
+VALENTINA (laugh): That's how I got this job!

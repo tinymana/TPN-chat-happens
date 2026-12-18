@@ -1,0 +1,8 @@
+{
+  "block_minutes": 25,
+  "captions": false,
+  "speed": 1.0,
+  "game_from": "18:50",
+  "game_until": "23:00",
+  "guess_seconds": 25
+}

@@ -1,0 +1,12 @@
+kind: story
+title: Being wrong
+
+VALENTINA (tender; act=lean): Can I say something to the ones who haven't got one right yet?
+VALENTINA (plain): I see you. You're in there. You're typing. And every time, it's the other one.
+VALENTINA (warm): I was on a game show once, as a contestant. I was nineteen. They asked me to name a fruit.
+* beat 1.1
+VALENTINA (dry): I said soup.
+VALENTINA (laugh): On television! To a live audience! I looked right down the camera, and I said soup!
+* beat .7
+VALENTINA (warm; act=gesture): And I went home, and I cried, and the next day a producer called me up and said, that was the best thing that's ever happened on our show.
+VALENTINA (tender): So you keep typing, sweetheart. You never know who's going to love your soup.

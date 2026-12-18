@@ -1,0 +1,9 @@
+kind: meet
+title: Meet the house: Omar
+
+VALENTINA (warm; act=lean): Can I tell you about Omar?
+VALENTINA (plain): Omar plays with us every night. He can't win anything. It's in the rules. He asked me to read him the rules, and then he corrected them.
+* beat .9
+VALENTINA (dry): I asked him once how he was doing. He said, technically, or emotionally?
+VALENTINA (laugh): So if you want a reason to play tonight, beat Omar. That's it. That's the reason. There's nothing in this world like the look on that man's face when somebody called Pickle Dave gets one he missed.
+VALENTINA (warm; act=gesture): He says he lets you win. He doesn't let you win. He goes home and reads.

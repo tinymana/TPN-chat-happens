@@ -1,0 +1,10 @@
+kind: meet
+title: Meet the house: Hank Doubt
+
+VALENTINA (warm): Let's talk about Hank.
+VALENTINA (plain): Hank Doubt, from FOILED. Very tall. Very quiet. Very, very much fur.
+* beat 1
+VALENTINA (dry; look=left): I'm not going to say anything. Nobody's saying anything.
+VALENTINA (plain): He takes a full minute on every question, and then he asks who wrote it. And where they got it. And whether anybody's checked.
+VALENTINA (laugh): I gave him a chocolate coin for a right answer, and he asked me for a receipt!
+VALENTINA (tender; act=lean): But I'll tell you something. When somebody new joins the chat, and they get one wrong, Hank always gets the next one wrong too. Every time. He thinks I haven't noticed.

@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chat Happens! with Valentina Vega</title><meta name="description" content="The trivia game the chat plays. One letter, no sign-up, and the month’s winner becomes a puppet on The Puppet Network.">
+<meta property="og:title" content="Chat Happens! with Valentina Vega"><meta property="og:description" content="The chat plays. The winner becomes a puppet."><meta property="og:image" content="https://tinymana.github.io/TPN-chat-happens/site/share.jpg"><meta name="theme-color" content="#040a2b">
+<link rel="icon" href="site/icon.png"><link rel="preload" as="font" type="font/woff2" href="studio/fonts/lilita-one-latin-400-normal.woff2" crossorigin><link rel="preload" as="image" href="site/board.webp"><link rel="stylesheet" href="site/site.css">
+</head>
+<body>
+<a class="skip" href="#standings">Skip to the standings</a>
+<header><a class="logo" href="./"><img src="studio/assets/logo.webp" width="1100" height="770" alt="Chat Happens!"></a>
+  <nav aria-label="Sections"><a href="#how">How to play</a><a href="#standings">Standings</a><a href="#prize">The prize</a><a href="rules.html">Rules</a></nav>
+  <label class="sw"><span class="sr">Other TPN channels</span><select id="channels"><option value="">TPN channels</option></select></label></header>
+<main>
+  <section id="play"><img src="site/board.webp" width="1672" height="941" alt="Valentina Vega, a puppet in a teal sequin jacket, showing off a big game board beside her red button">
+    <div id="board"><div class="top"><span id="part">Practice</span><span id="tally"></span></div><h1 id="q">The trivia game the chat plays</h1><div id="ans"></div><p id="said" role="status"></p><button id="next" hidden>Next question</button></div></section>
+
+  <section id="how"><div><h2>You play in the chat</h2><p>Valentina Vega asks twelve questions a night on The Puppet Network. Open the YouTube chat and type one letter. That’s all there is to it.</p>
+      <ol><li><b>Watch.</b> The question goes up, and then the four answers.</li><li><b>Type A, B, C or D.</b> You can change your mind. Only your last letter counts.</li><li><b>Keep your points.</b> They add up until the 24th of the month. A wrong answer costs nothing.</li></ol>
+      <div class="row"><a class="btn red" href="https://www.youtube.com/@watchtpn/live">Watch on YouTube</a><a class="btn" href="studio/?demo">See a sample show</a></div></div>
+    <img src="site/buzz.webp" width="1200" height="675" loading="lazy" alt="Valentina hitting her buzzer with one eyebrow up"></section>
+
+  <section id="standings"><h2 id="when">The standings</h2><p id="note" role="status">Fetching the board.</p><ol id="rows"></ol><p class="small" id="house" hidden>The puppets marked “house” play along, but they can’t win.</p></section>
+
+  <section id="prize"><img src="site/trophy.webp" width="1200" height="675" loading="lazy" alt="Valentina holding up a gold trophy while confetti falls"><div><h2>Win the month, be a puppet</h2><p>The player with the most points gets their own puppet on The Puppet Network. You help design it: the hair, the nose, the clothes, the name. We build it, it joins the cast, and it stays.</p><p>If two players finish level, they play it off live. Nobody’s name gets pulled out of anything.</p><p>The winner sits out the next month, so everybody gets a shot. It’s free, and there’s nothing to buy. <a href="rules.html">Read the rules</a>.</p></div></section>
+
+  <section id="wall" hidden><h2>They won. Now they’re puppets</h2><ul id="winners"></ul></section>
+</main>
+<footer><p>Valentina Vega is a puppet. The button is real, as far as she’s concerned.</p><p>YouTube doesn’t sponsor or run this game. <a href="rules.html">Rules and privacy</a></p><p>A <a href="https://www.thepuppet.network">Puppet Network</a> show by Tiny Mana Studios.</p></footer>
+<script src="site/site.js" type="module"></script>
+</body>
+</html>

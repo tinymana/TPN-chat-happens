@@ -1,0 +1,9 @@
+kind: story
+title: A word about cheating
+
+VALENTINA (stern; act=point): I want to talk about looking it up.
+* beat 1.2
+VALENTINA (dry): I know you do it.
+VALENTINA (plain): I ask a question, and there's this little silence, and then forty people get it right at exactly the same time. With the spelling.
+VALENTINA (warm): And I'm not mad. I give you twenty-five seconds. If you can type it, find it, read it and come back to me in twenty-five seconds, that's a skill. Put it on your resume.
+VALENTINA (laugh): But the ones who look it up and still get it wrong? You're my favorites. You're my absolute favorites. Never change.

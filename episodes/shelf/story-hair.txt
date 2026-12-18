@@ -1,0 +1,10 @@
+kind: story
+title: The hair
+
+VALENTINA (dry; act=hair): Yes. It's real.
+* beat 1
+VALENTINA (plain): It's real yarn.
+VALENTINA (warm): It takes two hours every day, and it's got its own chair. It had its own parking space, and then there was an argument with Barry Goldberg's driver.
+VALENTINA (dry): I was in an elevator once with a man who said, isn't that heavy? And I said, sir, so is being forgettable.
+* beat .9
+VALENTINA (laugh): And then the doors closed on it, and we were in there for an hour.

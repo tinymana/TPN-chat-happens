@@ -1,0 +1,11 @@
+kind: story
+title: Before the button
+
+VALENTINA (warm; act=lean): You know what I did before this? I was a magician's assistant.
+VALENTINA (plain): The Amazing Keith. I got sawed in half twice a night, and three times on Saturdays.
+* beat .8
+VALENTINA (dry): He got a standing ovation. I got a Band-Aid.
+VALENTINA (plain): And one night in Reno, I'm in the box, I'm in two pieces, and Keith forgets the next part. He just stands there. Sweating. Holding a saw.
+VALENTINA (laugh): So my top half hosted the show for forty minutes!
+VALENTINA (warm; act=gesture): I did jokes. I did a little quiz. People were shouting out answers. And I thought, well. There it is. That's what I'm for.
+VALENTINA (dry): Somebody did put me back together. Eventually. Don't ask about the left shoe.

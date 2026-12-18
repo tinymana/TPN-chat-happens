@@ -1,0 +1,12 @@
+kind: rules
+title: How to play
+panel p = card | How to play | 1: Valentina asks a question | 2: Type A, B, C or D in the YouTube chat | 3: Change your mind until time's called | 4: Right answers are points. Points last all month
+
+VALENTINA (warm): If you just walked in, hi. You're gorgeous. Here's the whole game.
+* show p
+VALENTINA (plain; look=screen; act=count): I ask a question. Four answers come up. You type one letter in the YouTube chat. A, B, C or D.
+VALENTINA (plain; look=cam): You can change your mind right up until time's called. I only count the last one.
+VALENTINA (warm): The right letter gets you points. The wrong letter gets you nothing, and I'll never tell anybody.
+* hide
+VALENTINA (dry): It isn't about being fast. Some of you are watching on good internet, and some of you are watching on a potato. Everybody gets the same chance.
+VALENTINA (laugh; act=gesture): And no, you can't type all four!
