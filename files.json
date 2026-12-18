@@ -1,7 +1,7 @@
 {
 "show/__init__.py": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
 "show/dashboard.html": "668fba5d10cc624997beae6fe4b9b367d8eb101a",
-"show/engine.py": "a1cc72463f0e6399c6eda5505946b2b76635fbe4",
+"show/engine.py": "4d940efc198e619f0f47baa6273b76b44b0d2446",
 "show/game.py": "33aa7ecdbc40ec358dcdcf1519220f804106561e",
 "show/lines.py": "66b4da39745eb388cb6b0b29f5347576d32b2772",
 "show/memory.py": "ee5ed7646e70342ab63cdf3907f82aba2444f8b7",
@@ -10,7 +10,7 @@
 "show/server.py": "1224db9542fce4fabcde36d9b4183a41e85d4063",
 "show/settings.py": "fa15fd4a0c154b8b2a7691931cd0018903def47a",
 "show/viewers.py": "47200e4ede5581acf43742075d017bb2291d2038",
-"show/voice.py": "3d7540e70989cb1d42c60372735bb555a3b8e10b",
+"show/voice.py": "7f42807aadbee54648880cdac354e2a60e82e43e",
 "show/voice_worker.py": "ecdff08cc4ea2e42373fd9f2611209df01ed0552",
 "show/writer.py": "92aeb617459f1c4f346f1e31a385aec011a47218",
 "show/data/questions.dat": "432c9d662c3af50c951f57d727c2906a583e9e9b",
